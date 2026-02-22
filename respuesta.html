@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>DATOS RECIBIDOS</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="contenedor">
+<h1>DATOS RECIBIDOS</h1>
+<p id="resultado"></p>
+<a href="index.html">Regresar</a>
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+
+document.getElementById("resultado").innerHTML =
+"Matricula: " + params.get("matricula") + "<br>" +
+"Nombre: " + params.get("nombre") + "<br>" +
+"Materia: " + params.get("materia");
+</script>
+
+</body>
+</html>
